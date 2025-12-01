@@ -1,6 +1,5 @@
-# AI Agents: Simple Report and Factory Plan
-
-## Section 1: Quick Answers
+# AI Agents
+## Section 1: Answers
 
 ### 1. LangChain vs AutoGen: The AI Toolkits
 
